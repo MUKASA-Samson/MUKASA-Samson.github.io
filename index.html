@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MUKASA Samson</title>
+<meta name="description" content="MUKASA Samson runs operations and builds the systems they depend on: a school marks system in use since 2022–23, and e-commerce and delivery platforms in Kigali.">
+<meta name="theme-color" content="#06222e">
+<link rel="canonical" href="https://mukasa-samson.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mukasa-samson.github.io/">
+<meta property="og:title" content="MUKASA Samson: operations, and the systems behind them">
+<meta property="og:description" content="I taught secondary school for over four years and built my school's marks system. Now I run e-commerce and delivery operations in Kigali, on platforms I designed and built.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2306222e'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23e0105f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a portfolio for employers and committees, calm and exact
+   IDEA a route map of one working habit, travelled twice: once in a school, once in a business
+   PICTURE four stations on one bold line, each with what happened at school and at work
+   COLOUR ice ground, deep ink, hot pink for the route's stations only
+   TYPE Space Grotesk 500/700 + Inter
+   LAYOUT laptop: name and lead across the top, the route full width beneath; phone: name, then the route running down the left */
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e3f2f7);--soft:light-dark(#33505c,#a7c6d1);--line:light-dark(#a9d2df,#1d4a5a);--school:light-dark(#c7e7f1,#0b3443);--work:light-dark(#ffffff,#0f3d4e);--pink:light-dark(#e0105f,#ff5c97);--panel:light-dark(#ffffff,#0b2f3d)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+a{color:inherit;text-decoration-color:var(--pink);text-underline-offset:3px}
+a:hover{color:var(--pink)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:999px;z-index:9}
+.skip:focus{left:16px}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 48px;align-items:end;padding-bottom:28px}
+.top h1{font-size:clamp(40px,6vw,64px);font-weight:700}
+.lead{font-family:"Space Grotesk",Inter,sans-serif;font-size:clamp(20px,2.4vw,26px);font-weight:500;margin:14px 0 0;max-width:24ch;line-height:1.2}
+.intro p{margin:0 0 14px;max-width:62ch}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 16px;border:1.5px solid var(--ink);border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn.main:hover{background:var(--pink);border-color:var(--pink);color:#fff}
+.route-title{font-size:clamp(22px,2.6vw,30px);font-weight:500;margin:0 0 18px;max-width:30ch}
+.route{display:grid;grid-template-columns:7.5em repeat(4,minmax(0,1fr));column-gap:12px;row-gap:10px;position:relative}
+.line{grid-column:2/-1;grid-row:1;align-self:start;height:6px;margin-top:9px;background:var(--ink);border-radius:3px;margin-inline:10px 0}
+.st{grid-row:1;position:relative;padding-top:34px}
+.st::before{content:"";position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--pink);border:5px solid var(--bg)}
+.st h3{font-size:19px;font-weight:700}
+.st p{margin:4px 0 0;font-size:14px;color:var(--soft);line-height:1.4}
+.zone{font-weight:600;font-size:14px;align-self:center}
+.cell{padding:14px 16px;border-radius:10px;font-size:15px;line-height:1.45}
+.cell b{display:none}
+.r2{grid-row:2;background:var(--school)}
+.r3{grid-row:3;background:var(--work);border:1px solid var(--line)}
+.c1{grid-column:2}.c2{grid-column:3}.c3{grid-column:4}.c4{grid-column:5}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:700;margin-bottom:8px}
+.sub{color:var(--soft);margin:0 0 24px;max-width:66ch}
+.systems{width:100%;border-collapse:collapse;margin:0 0 36px;font-size:15px}
+.systems th{text-align:left;font-size:13px;color:var(--soft);font-weight:600;padding:0 16px 8px 0;border-bottom:1.5px solid var(--ink)}
+.systems td{padding:10px 16px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.systems td:first-child{font-weight:600}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px 40px;padding:28px 0;border-top:1px solid var(--line);scroll-margin-top:16px}
+.case h3{font-size:24px;font-weight:700}
+.meta{margin:8px 0 0;color:var(--soft);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--panel);border:1px solid var(--line)}
+.case dl{margin:0;display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:10px 18px}
+.case dt{font-weight:600}
+.case dd{margin:0}
+.case dd ul{margin:6px 0 0;padding-left:1.1em}
+.case dd li{margin:0 0 4px}
+.panel{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 48px}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:4px 16px;padding:12px 0;border-top:1px solid var(--line)}
+.rows .when{font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rows p{margin:2px 0 0;color:var(--soft);font-size:15px}
+h3.small{font-size:20px;margin:0 0 10px}
+.skills{margin:0}
+.skills div{padding:10px 0;border-top:1px solid var(--line)}
+.skills dt{font-weight:600}
+.skills dd{margin:2px 0 0;color:var(--soft);font-size:15px}
+.habits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;margin:0;padding:0;list-style:none}
+.habits li{border-top:3px solid var(--pink);padding-top:12px}
+.habits h3{font-size:19px;margin-bottom:6px}
+.habits p{margin:0;color:var(--soft);font-size:15px}
+footer{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+footer h2{margin-bottom:12px}
+footer p{margin:0 0 14px;max-width:60ch}
+.fine{font-size:14px;color:var(--soft)}
+@media(max-width:860px){.top,footer,.cols{grid-template-columns:minmax(0,1fr)}.case{grid-template-columns:minmax(0,1fr)}.habits{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){
+.route{display:block;border-left:6px solid var(--ink);margin-left:9px;padding-left:22px}
+.line,.zone{display:none}
+.st{padding-top:0;margin-top:22px}
+.st::before{left:-37px;top:-2px}
+.cell{margin-top:8px}
+.cell b{display:block;font-size:13px;margin-bottom:2px}
+.case dl,.rows li{grid-template-columns:minmax(0,1fr)}
+.systems thead{display:none}
+.systems tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
+.systems td{display:block;border:0;padding:1px 0}
+.systems td[data-l]::before{content:attr(data-l) ": ";color:var(--soft)}
+}
+@media print{body{background:#fff;color:#000}.links,.btn,.skip{display:none}.case,.rows li,.systems tr,.habits li{break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to the work</a>
+
+<header class="band">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>MUKASA Samson</h1>
+        <p class="lead">I run operations and build the systems they depend on.</p>
+      </div>
+      <div class="intro">
+        <p>I taught secondary school in Rwanda for over four years, and the marks system I built for my school is still how it produces its report cards. Today I manage e-commerce and delivery operations at TAP TAP GROUP Ltd in Kigali, on platforms I designed and built.</p>
+        <div class="links">
+          <a class="btn main" href="mailto:mukasainfo@gmail.com">Email me</a>
+          <a class="btn" href="#work">See the work</a>
+          <a class="btn" href="https://github.com/MUKASA-Samson/Job_Market_For_Data_Professionals">Data project on GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="route-title">The same habit, in a classroom and in a business</h2>
+    <div class="route">
+      <div class="line" aria-hidden="true"></div>
+      <div class="zone" style="grid-row:2;grid-column:1">At school</div>
+      <div class="zone" style="grid-row:3;grid-column:1">At work</div>
+
+      <div class="st c1"><h3>Listen</h3><p>Start with the people doing the job.</p></div>
+      <div class="cell r2 c1"><b>At school</b>Teachers kept marks by hand, on paper and in notebooks.</div>
+      <div class="cell r3 c1"><b>At work</b>Shops selling on TikTok lives needed delivery, but their orders never reached our apps.</div>
+
+      <div class="st c2"><h3>Find the break</h3><p>Where does the work go wrong?</p></div>
+      <div class="cell r2 c2"><b>At school</b>The national system, CAMIS, reports at the end of term: too late to help a student who is struggling now.</div>
+      <div class="cell r3 c2"><b>At work</b>Nobody could trace those parcels, or the mobile-money payments for them.</div>
+
+      <div class="st c3"><h3>Build it simple</h3><p>A tool that fits how people work.</p></div>
+      <div class="cell r2 c3"><b>At school</b>A marks system with report cards every two weeks, and an offline Windows app for when the internet fails.</div>
+      <div class="cell r3 c3"><b>At work</b>An offline parcel log in the rider app, and reconciliation that matches every payment to its parcel.</div>
+
+      <div class="st c4"><h3>Keep it running</h3><p>A tool is only useful if it lasts.</p></div>
+      <div class="cell r2 c4"><b>At school</b>In use since 2022–23. Two more schools have asked for it, and a regional version is planned.</div>
+      <div class="cell r3 c4"><b>At work</b>More than 1,000 automated tests, written runbooks, a guide for every staff role, and daily, weekly and monthly reports.</div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band" id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="sub">Everything below except the data project is in use today. Most of the code belongs to the school or the company I built it for, so the repositories are private. I'm glad to walk you through any of these systems in a call.</p>
+
+    <table class="systems">
+      <thead><tr><th scope="col">System</th><th scope="col">Who uses it</th><th scope="col">My part</th></tr></thead>
+      <tbody>
+        <tr><td><a href="#marks">Marks system and its Windows app</a></td><td data-l="Used by">Teachers and school leaders at GS Gihembe, since 2022–23</td><td data-l="My part">Designed and built it alone</td></tr>
+        <tr><td><a href="#express">TAP TAP EXPRESS: a website and three apps</a></td><td data-l="Used by">Customers, shops, riders and staff in Kigali</td><td data-l="My part">Designed and built it; I run the operation</td></tr>
+        <tr><td><a href="#parcels">Parcel log, payment matching and KPI tracking</a></td><td data-l="Used by">Riders, dispatch, partner relations, finance and managers</td><td data-l="My part">Designed and built it</td></tr>
+        <tr><td><a href="#department">How the department runs</a></td><td data-l="Used by">The E-commerce &amp; Express team</td><td data-l="My part">Wrote the plan, the guides and the procedures</td></tr>
+        <tr><td><a href="#market">TAP TAP MARKET and its seller app</a></td><td data-l="Used by">Buyers and sellers</td><td data-l="My part">Led the team that built it</td></tr>
+        <tr><td><a href="#me">Me, a personal finance app</a></td><td data-l="Used by">People I share it with directly</td><td data-l="My part">Designed and built it alone</td></tr>
+        <tr><td><a href="#more">Operations system, car sales website, data project</a></td><td data-l="Used by">Company staff, car buyers, anyone on GitHub</td><td data-l="My part">Built them</td></tr>
+      </tbody>
+    </table>
+
+    <article class="case" id="marks">
+      <div>
+        <h3>Marks and performance system</h3>
+        <p class="meta">GS Gihembe, Kamonyi District. In use since 2022–23; Windows app since November 2026.</p>
+        <div class="tags"><span>Google Apps Script</span><span>Google Sheets</span><span>Tauri</span><span>JavaScript</span></div>
+      </div>
+      <dl>
+        <dt>The problem</dt><dd>Marks lived in notebooks, and official reports came only at the end of term. By then a struggling student had lost weeks.</dd>
+        <dt>What I built</dt><dd>Each teacher enters marks in their own sheet. The system combines them into report cards every two weeks, class marksheets and rankings, performance by class, subject and teacher, and each student's progress over time. A missing mark prints as a dash so it gets followed up. In 2026 I rebuilt it with a proper web app for the school's administrators, Google sign-in and PDF export.</dd>
+        <dt>Working offline</dt><dd>Printing for a whole school ran into Google's six-minute limit for scripts, and the internet in rural schools is unreliable. So I built a Windows app that reads one export file and needs no connection at all. It prints a whole school's reports in seconds:
+          <ul>
+            <li>term, annual and progress report cards, and class marksheets;</li>
+            <li>insights: classes compared, subjects ranked, a subject-by-class heat map, the gap between boys and girls, and the students who need support;</li>
+            <li>progress: who improved, held steady or dropped, each student's path against the class average, and a "celebrate progress" list of the biggest climbers, wherever they rank.</li>
+          </ul></dd>
+        <dt>Where it stands</dt><dd>The school has used it since the 2022–2023 school year, and the Head Teacher has confirmed this in a signed letter. Two more schools have asked for it and are being set up, using a written setup guide. Next is a regional version that serves many schools from one setup.</dd>
+      </dl>
+    </article>
+
+    <article class="case" id="express">
+      <div>
+        <h3>TAP TAP EXPRESS delivery platform</h3>
+        <p class="meta">Kigali, 2026 to now. <a href="https://taptapexpres.com">taptapexpres.com</a></p>
+        <div class="tags"><span>Laravel</span><span>Livewire</span><span>Flutter</span><span>MySQL</span><span>Firebase</span><span>Google Maps</span><span>Mobile money</span></div>
+      </div>
+      <dl>
+        <dt>The problem</dt><dd>Customers, shops, riders and dispatch all need to see the same order at the same moment, and trust every hand-over.</dd>
+        <dt>What I built</dt><dd>A website and three Android apps: TT Express for customers (<a href="https://play.google.com/store/apps/details?id=rw.co.taptapexpres.customer">on Google Play</a>), TT Vendor for shops and TT Motari for riders, with a staff side for dispatch, support, content and finance. Fees follow delivery zones. A rider can't close a delivery without the customer's code. The bikes have no GPS trackers, so the rider app shares live location and dispatch can assign and guide the nearest rider. When something needs a person, staff hear an alert and get a notification that opens the exact order. Customers pay by mobile money or from their wallet. The shop app also works in Chinese, for Chinese-speaking shop owners.</dd>
+        <dt>Built for the road</dt><dd>Riders are busy, and many don't enjoy using phones. So TT Motari asks for as little as possible, uses big buttons and keeps working without network.</dd>
+        <dt>How it's kept safe</dt><dd>More than 1,000 automated tests, separate test and live systems, written deployment runbooks, staff access by role with two-step sign-in, a log of sensitive changes, a page where customers can delete their account, and legal pages I wrote myself.</dd>
+      </dl>
+    </article>
+
+    <article class="case" id="parcels">
+      <div>
+        <h3>Parcels, payments and the numbers behind them</h3>
+        <p class="meta">TAP TAP GROUP Ltd, E-commerce &amp; Express Department. Live since late November 2026.</p>
+        <div class="tags"><span>Flutter</span><span>Laravel</span><span>SQL</span><span>Offline sync</span></div>
+      </div>
+      <dl>
+        <dt>The problem</dt><dd>Some partner shops sell through TikTok lives, so their orders never touch our apps, yet our riders deliver them. Some of what the department needed to measure wasn't recorded at all: no delivery had a promised time to measure against, and complaints made by phone were never written down.</dd>
+        <dt>What I built</dt><dd>
+          <ul>
+            <li>A parcel log in the rider app that works without internet and sends each record exactly once when the phone is back online, in the background, with a reminder about anything still unsent.</li>
+            <li>Reconciliation that matches mobile-money payments to the parcels riders recorded, and puts every difference in front of Finance before the day closes.</li>
+            <li>A workspace for the Partner Relations Officer: shop visits, each shop's agreement, and what to follow up next.</li>
+            <li>Tracking for the 16 indicators in the department's Strategic Plan 2027–2029: delivery promise times, rider shifts, a complaints log, and daily, weekly and monthly reports.</li>
+          </ul></dd>
+        <dt>Where it stands</dt><dd>Every parcel and payment for those shops can now be traced, and the indicators were being tracked by early December 2026, ahead of the plan's own timetable.</dd>
+      </dl>
+    </article>
+
+    <article class="case" id="department">
+      <div>
+        <h3>How the department runs</h3>
+        <p class="meta">TAP TAP GROUP Ltd, E-commerce &amp; Express Department. 2026 to now.</p>
+        <div class="tags"><span>Strategic planning</span><span>KPIs</span><span>Procedures</span><span>Recruitment</span></div>
+      </div>
+      <dl>
+        <dt>The problem</dt><dd>Software alone doesn't run a department. People need to know who does what, what good work looks like, and how to tell whether it's working.</dd>
+        <dt>What I did</dt><dd>
+          <ul>
+            <li>Wrote the department's Strategic Plan 2027–2029: goals, 16 indicators, roles, risks and a review routine.</li>
+            <li>Wrote a question-and-answer guide for every staff role, checked against how the system really behaves, and kept up to date when it changes.</li>
+            <li>Put together an offline kit of procedures, templates and checklists for daily operations.</li>
+            <li>Lead the team and its weekly operations meeting, and recruited for four roles, with an interview pack that asks every candidate the same questions.</li>
+          </ul></dd>
+        <dt>Why it matters</dt><dd>2027 starts from a baseline instead of guesses, and a new team member can learn the job from the guide for their role.</dd>
+      </dl>
+    </article>
+
+    <article class="case" id="market">
+      <div>
+        <h3>TAP TAP MARKET</h3>
+        <p class="meta">Team project I led. <a href="https://ttmarkett.com">ttmarkett.com</a></p>
+        <div class="tags"><span>Laravel</span><span>Livewire</span><span>Flutter</span><span>English · Kinyarwanda · Chinese</span></div>
+      </div>
+      <dl>
+        <dt>What we built</dt><dd>A multi-vendor marketplace and its seller app. Buyers can shop in English, Kinyarwanda or Chinese. Orders go straight to TAP TAP EXPRESS for delivery, so nobody types them in twice.</dd>
+        <dt>My part</dt><dd>I led the project team, and I built the link between the marketplace and the delivery platform.</dd>
+      </dl>
+    </article>
+
+    <article class="case" id="me">
+      <div>
+        <h3>Me, personal finance app</h3>
+        <p class="meta">Android. Independent project, shared directly with users.</p>
+        <div class="tags"><span>Flutter</span><span>Drift</span><span>SQLite</span></div>
+      </div>
+      <dl>
+        <dt>The problem</dt><dd>A lot of daily spending goes through mobile money, and typing every payment into an app is a chore few people keep up.</dd>
+        <dt>What I built</dt><dd>With the user's permission, Me reads mobile-money and bank SMS, in English and Kinyarwanda, and turns each one into a ready-filled entry. It recognises transfers between the user's own accounts and the fee on each payment. It checks every account against the balance in its SMS and flags money that moved without one, such as a card payment or a bank charge. It keeps budgets, loans, events like a trip or a wedding, and the small repeat payments that quietly add up.</dd>
+        <dt>Privacy</dt><dd>Everything stays on the phone. A PIN or fingerprint locks the app, and backups to Google Drive are encrypted.</dd>
+      </dl>
+    </article>
+
+    <article class="case" id="more">
+      <div>
+        <h3>More</h3>
+      </div>
+      <dl>
+        <dt>Operations</dt><dd>An internal system for the company: tasks tied to goals on a drag-and-drop board, a check that work was finished on time, attendance with a daily report before clocking out, team chat, PDF reports and company finance.</dd>
+        <dt>Car sales</dt><dd><a href="https://taptapcars.com">taptapcars.com</a>: an inventory of imported vehicles, with a simple admin side and inquiries by WhatsApp, phone or form.</dd>
+        <dt>Data</dt><dd><a href="https://github.com/MUKASA-Samson/Job_Market_For_Data_Professionals">Job Market for Data Professionals</a>: a 2023 job-postings dataset analysed with PostgreSQL and Tableau. The code is public.</dd>
+      </dl>
+    </article>
+  </div>
+</section>
+
+<section class="band panel">
+  <div class="wrap">
+    <h2>How I work</h2>
+    <p class="sub">The same few rules, whether the users are teachers, riders or a finance team.</p>
+    <ul class="habits">
+      <li><h3>Fit the conditions</h3><p>Rural schools lose internet and riders lose network, so both systems work offline. A busy rider gets fewer fields and bigger buttons.</p></li>
+      <li><h3>Make mistakes visible</h3><p>A missing mark prints as a dash. A payment that doesn't match its parcel goes to Finance the same day. A rider can't close a delivery without the customer's code.</p></li>
+      <li><h3>Write it down</h3><p>Setup guides, deployment runbooks, role guides and legal pages, so the work doesn't depend on me being in the room.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap cols">
+    <div>
+      <h3 class="small">Experience</h3>
+      <ul class="rows">
+        <li><span class="when">2026 to now</span><div>DevOps and Operations Manager, TAP TAP GROUP Ltd, Kigali<p>Run the daily operations of TAP TAP MARKET, TAP TAP EXPRESS and delivery for partner shops, lead the department team, wrote its Strategic Plan 2027–2029, and recruited for four roles.</p></div></li>
+        <li><span class="when">2022 to 2026</span><div>Teacher of Literature in English, GS Gihembe, Kamonyi<p>Built and ran the school's marks and performance system alongside teaching.</p></div></li>
+        <li><span class="when">2022</span><div>Teacher of English, ECOSE Musambira, Kamonyi</div></li>
+        <li><span class="when">2018 to 2021</span><div>Bachelor of Education with Honours in English and Kiswahili, University of Rwanda<p>Awarded November 2022.</p></div></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="small">Skills and learning</h3>
+      <dl class="skills">
+        <div><dt>Operations</dt><dd>Daily operations and dispatch, process design, written procedures and role guides, KPIs and reporting, strategic planning, recruitment</dd></div>
+        <div><dt>Building systems</dt><dd>Laravel and Livewire, Flutter, Google Apps Script, Tauri, MySQL and SQLite, mobile-money payments, maps and push notifications, Git, automated testing, deployment and backups, AI coding assistants</dd></div>
+        <div><dt>Data</dt><dd>SQL (PostgreSQL), Tableau, spreadsheets, Python, dashboards</dd></div>
+        <div><dt>Certificates</dt><dd>ALX Data Science (13 months), Data Analytics, Python Programming, Machine Learning, AI Career Essentials, Professional Foundations and Virtual Assistant; Microsoft Certified Educator; Digital Competency Passport for Educators; IBM SkillsBuild AI Literacy</dd></div>
+        <div><dt>Languages</dt><dd>Kinyarwanda, English, Kiswahili</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band panel">
+  <div class="wrap" style="display:contents">
+    <div>
+      <h2>Let's talk</h2>
+      <p>I'm interested in digital operations, business systems and education technology. If your team has work that breaks in the same place every week, I'd like to hear about it.</p>
+      <div class="links"><a class="btn main" href="mailto:mukasainfo@gmail.com">mukasainfo@gmail.com</a><a class="btn" href="https://github.com/MUKASA-Samson">GitHub</a></div>
+    </div>
+    <p class="fine">Kigali, Rwanda. Screens and data from these systems are never shown here: they belong to students, customers and the organisations I work with. Updated December 2026.</p>
+  </div>
+</footer>
+
+</body>
+</html>
