@@ -1,6 +1,6 @@
 {
-  "version": "1.6.1",
-  "notes": "Me now tells you when a new version is out.",
-  "arm64": "https://github.com/MUKASA-Samson/MUKASA-Samson.github.io/releases/download/me-1.6.1/Me-arm64.apk",
-  "armv7": "https://github.com/MUKASA-Samson/MUKASA-Samson.github.io/releases/download/me-1.6.1/Me-armv7.apk"
+  "version": "1.6.2",
+  "notes": "Drive backup works, and every evening Me logs the sure transactions for you.",
+  "arm64": "https://github.com/MUKASA-Samson/MUKASA-Samson.github.io/releases/download/me-1.6.2/Me-arm64.apk",
+  "armv7": "https://github.com/MUKASA-Samson/MUKASA-Samson.github.io/releases/download/me-1.6.2/Me-armv7.apk"
 }
