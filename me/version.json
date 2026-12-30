@@ -1,6 +1,6 @@
 {
-  "version": "1.6.6",
-  "notes": "Your MoMo Pay wallet gets its own account, and transfers logged twice are caught.",
-  "arm64": "https://github.com/MUKASA-Samson/MUKASA-Samson.github.io/releases/download/me-1.6.6/Me-arm64.apk",
-  "armv7": "https://github.com/MUKASA-Samson/MUKASA-Samson.github.io/releases/download/me-1.6.6/Me-armv7.apk"
+  "version": "1.6.7",
+  "notes": "A separate MoMo Pay wallet is set up by itself only once your SMS prove it; until then Me asks.",
+  "arm64": "https://github.com/MUKASA-Samson/MUKASA-Samson.github.io/releases/download/me-1.6.7/Me-arm64.apk",
+  "armv7": "https://github.com/MUKASA-Samson/MUKASA-Samson.github.io/releases/download/me-1.6.7/Me-armv7.apk"
 }
