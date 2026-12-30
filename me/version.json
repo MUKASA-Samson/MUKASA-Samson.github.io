@@ -1,6 +1,6 @@
 {
-  "version": "1.6.3",
-  "notes": "Customers who pay your MoMo Pay from Airtel now count as sales.",
-  "arm64": "https://github.com/MUKASA-Samson/MUKASA-Samson.github.io/releases/download/me-1.6.3/Me-arm64.apk",
-  "armv7": "https://github.com/MUKASA-Samson/MUKASA-Samson.github.io/releases/download/me-1.6.3/Me-armv7.apk"
+  "version": "1.6.4",
+  "notes": "Updates show up the same day, and Airtel customers count as MoMo Pay sales.",
+  "arm64": "https://github.com/MUKASA-Samson/MUKASA-Samson.github.io/releases/download/me-1.6.4/Me-arm64.apk",
+  "armv7": "https://github.com/MUKASA-Samson/MUKASA-Samson.github.io/releases/download/me-1.6.4/Me-armv7.apk"
 }
