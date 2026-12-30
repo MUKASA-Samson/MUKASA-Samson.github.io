@@ -1,6 +1,6 @@
 {
-  "version": "1.6.4",
-  "notes": "Updates show up the same day, and Airtel customers count as MoMo Pay sales.",
-  "arm64": "https://github.com/MUKASA-Samson/MUKASA-Samson.github.io/releases/download/me-1.6.4/Me-arm64.apk",
-  "armv7": "https://github.com/MUKASA-Samson/MUKASA-Samson.github.io/releases/download/me-1.6.4/Me-armv7.apk"
+  "version": "1.6.5",
+  "notes": "Balance checks now spot an SMS you set aside and bring it back in one tap.",
+  "arm64": "https://github.com/MUKASA-Samson/MUKASA-Samson.github.io/releases/download/me-1.6.5/Me-arm64.apk",
+  "armv7": "https://github.com/MUKASA-Samson/MUKASA-Samson.github.io/releases/download/me-1.6.5/Me-armv7.apk"
 }
